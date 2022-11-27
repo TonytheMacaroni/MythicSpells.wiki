@@ -7,6 +7,7 @@ Makes the casting mob cast a MagicSpells spell.
 | Attribute | Aliases | Description | Default |
 | - | - | - | - |
 | spell | s | Spell to cast. Follows the [subspell format](https://forum.magicspells.dev/index.php?p=/discussion/30/cast-arguments-modes-delays-power). | |
+| passpower| pp | If `true`, the power used to cast the subspell is the same as the mechanic's power, instead of a power of `1`. | `true` |
 | passtargeting | pt | If `true`, the `spell`'s `can-target` list is modified to allow any mobs targeted by the mechanic to be casted upon. | `true` |
 | requiretarget | rt | If `true`, the mechanic must be casted with a targeted entity or location. By default `true` if the mechanic has targeters, and `false` otherwise. | |
 
