@@ -8,7 +8,7 @@ Sends a signal to a mythic mob.
 
 | Option | Description | Default |
 | - | - | - |
-| signal | Signal to send. | |
+| `signal` | Signal to send. | |
 
 ## Example
 
