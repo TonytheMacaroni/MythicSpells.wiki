@@ -1,4 +1,4 @@
-[Source Code](https://github.com/tonythemacaroni/MythicSpells/blob/main/src/main/java/com/tonythemacaroni/mythicspells/spells/SignalSpell.java)
+[Source Code](https://github.com/tonythemacaroni/MythicSpells/blob/main/src/main/java/com/tonythemacaroni/mythicspells/spells/ThreatSpell.java)
 
 ## Description
 
