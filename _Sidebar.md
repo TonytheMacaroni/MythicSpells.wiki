@@ -1,0 +1,4 @@
+- [Home](https://github.com/tonythemacaroni/MythicSpells/wiki)
+- [Mechanics](https://github.com/tonythemacaroni/MythicSpells/wiki/Mechanics)
+- [Spells](https://github.com/tonythemacaroni/MythicSpells/wiki/Spells)
+- [MagicSpells Conditions](https://github.com/tonythemacaroni/MythicSpells/wiki/MagicSpells-Conditions)
