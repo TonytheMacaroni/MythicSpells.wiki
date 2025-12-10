@@ -1,4 +1,5 @@
 - [Home](https://github.com/tonythemacaroni/MythicSpells/wiki)
 - [Mechanics](https://github.com/tonythemacaroni/MythicSpells/wiki/Mechanics)
 - [Spells](https://github.com/tonythemacaroni/MythicSpells/wiki/Spells)
+- [Spell Effects](https://github.com/tonythemacaroni/MythicSpells/wiki/Spell-Effects)
 - [MagicSpells Conditions](https://github.com/tonythemacaroni/MythicSpells/wiki/MagicSpells-Conditions)
